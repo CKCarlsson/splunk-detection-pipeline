@@ -20,5 +20,12 @@ standalone:
                 homePath: $SPLUNK_DB/win/db
                 coldPath: $SPLUNK_DB/win/colddb
                 thawedPath: $SPLUNK_DB/win/thaweddb
-                frozenTimePeriodInSeces: 259200
+                frozenTimePeriodInSecs: 2592000
+                maxTotalDataSizeMB: 5000
+
+              sysmon: 
+                homePath: $SPLUNK_DB/win/db
+                coldPath: $SPLUNK_DB/win/colddb
+                thawedPath: $SPLUNK_DB/win/thaweddb
+                frozenTimePeriodInSecs: 2592000
                 maxTotalDataSizeMB: 5000
