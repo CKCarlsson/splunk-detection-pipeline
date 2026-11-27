@@ -34,10 +34,10 @@ standalone:
           value:
             directory: /opt/splunk/etc/system/local 
             content: 
-              serverclass:sdp_windows:
+              serverClass:sdp_windows:
                 whitelist.0: LABPC01
                 whitelist.1: LABDC01
-              serverclass:sdp_windows:app:sdp_uf_outputs:
+              serverClass:sdp_windows:app:sdp_uf_outputs:
                 restartSplunkd: "true"
                 stateOnClient: enabled 
         
