@@ -40,7 +40,11 @@ standalone:
               serverClass:sdp_windows:app:sdp_uf_outputs:
                 restartSplunkd: "true"
                 stateOnClient: enabled 
+              serverClass:sdp_windows:app:sdp_windows_inputs:
+                restartSplunkd: "true"
+                stateOnClient: enabled
         
+
         - key: outputs
           value: 
             directory: /opt/splunk/etc/deployment-apps/sdp_uf_outputs/local
@@ -49,3 +53,17 @@ standalone:
                 deafultGroup: sdp
               tcpout:sdp:
                 server: 192.168.1.20:9997
+          
+        - key: inputs
+          value:
+            directory: /opt/splunk/etc/deployment-apps/sdp_windows_inputs/local
+            content:
+              WinEventLog://Security:
+                index: win
+                renderXml: "true"
+              WinEventLog://System:
+                index: win
+                renderXml: "true"
+              WinEventLog://Microsoft-Windows-Sysmon/Operational:
+                index: sysmon
+                renderXml: "true"
