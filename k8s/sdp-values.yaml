@@ -14,11 +14,11 @@ standalone:
 
         - key: indexes
           value: 
-            directory: /opt/splunk/etc/sdp_base/local
+            directory: /opt/splunk/etc/apps/sdp_base/local
             content:
               win:
                 homePath: $SPLUNK_DB/win/db
                 coldPath: $SPLUNK_DB/win/colddb
                 thawedPath: $SPLUNK_DB/win/thaweddb
-                frozenTimePeriodInSeces: 2592000
+                frozenTimePeriodInSeces: 259200
                 maxTotalDataSizeMB: 5000
