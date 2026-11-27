@@ -6,4 +6,5 @@ Jeg har satt opp en lab i VMware Workstation. Målet er å angripe egen lab med 
 VMer:
 - LABFW01  pfSence
 - LABPC01  Win11 Klient
-- LABSP01  Splunk All-in one instance (Splunk Enterprise)
+- LABKS01  k3s med splunk operator
+- LABDC01  Domenekontroller 
