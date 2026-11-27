@@ -1,0 +1,12 @@
+# Kubernetes / k3s credentials
+*kubeconfig*
+k3s.yaml
+.kube/
+
+# Secrets and keys
+secret*.yaml
+*secret*.yaml
+*.key
+*.pem
+id_*
+.env
