@@ -24,8 +24,8 @@ standalone:
                 maxTotalDataSizeMB: 5000
 
               sysmon: 
-                homePath: $SPLUNK_DB/win/db
-                coldPath: $SPLUNK_DB/win/colddb
-                thawedPath: $SPLUNK_DB/win/thaweddb
+                homePath: $SPLUNK_DB/sysmon/db
+                coldPath: $SPLUNK_DB/sysmon/colddb
+                thawedPath: $SPLUNK_DB/sysmon/thaweddb
                 frozenTimePeriodInSecs: 2592000
                 maxTotalDataSizeMB: 5000
