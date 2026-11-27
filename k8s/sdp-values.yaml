@@ -29,3 +29,23 @@ standalone:
                 thawedPath: $SPLUNK_DB/sysmon/thaweddb
                 frozenTimePeriodInSecs: 2592000
                 maxTotalDataSizeMB: 5000
+
+        - key: serverclass
+          value:
+            directory: /opt/splunk/etc/system/local 
+            content: 
+              serverclass:sdp_windows:
+                whitelist.0: LABPC01
+                whitelist.1: LABDC01
+              serverclass:sdp_windows:app:sdp_uf_outputs:
+                restartSplunkd: "true"
+                stateOnClient: enabled 
+        
+        - key: outputs
+          value: 
+            directory: /opt/spluk/etc/deployment-apps/sdp_uf_outputs/local
+            content:
+              tcpout:
+                deafultGroup: sdp
+              tcpout:sdp:
+                server: 192.168.1.20:9997
