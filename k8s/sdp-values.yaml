@@ -43,7 +43,7 @@ standalone:
         
         - key: outputs
           value: 
-            directory: /opt/spluk/etc/deployment-apps/sdp_uf_outputs/local
+            directory: /opt/splunk/etc/deployment-apps/sdp_uf_outputs/local
             content:
               tcpout:
                 deafultGroup: sdp
